@@ -11,6 +11,7 @@ env:
 jobs:
   aggregate:
     runs-on: ubuntu-latest
+    timeout-minutes: 120
     name: OpenAI API checker
 
     steps:
