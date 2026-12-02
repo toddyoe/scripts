@@ -1,6 +1,6 @@
 [submodule "anyrouter"]
 	path = anyrouter
-	url = https://github.com/millylee/anyrouter-check-in.git
+	url = https://github.com/yangchenwansui/anyrouter-check-in.git
 
 [submodule "leaflow"]
 	path = leaflow
